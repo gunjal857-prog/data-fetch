@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.chart{
+    border-bottom: 10px;
+    border-collapse: collapse;
+    background-color: rgb(171, 177, 175);
+    text-align: center;
+}
+.chart th td {
+      border: 1px solid black;
+    padding: 10px;
+}
